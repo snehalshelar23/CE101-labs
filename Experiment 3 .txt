@@ -1,0 +1,8 @@
+Experiment 3 - Linux commands 
+Linux is an open-source operating system.
+
+basic Linux commands:
+pwd - shows current directory 
+ls - lists files and folders
+cd - changes directory
+mkdir - creates a new folder 

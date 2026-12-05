@@ -1,0 +1,6 @@
+Experiment 2 - operating system 
+an operating system manages computer hardware and software resources.
+examples:
+windows
+Linux
+macOS

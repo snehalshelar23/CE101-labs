@@ -1,0 +1,4 @@
+Experiment 1 - Computer fundamentals 
+this experiment covers the basic concepts of computer, hardware and software.
+Name: Snehal Shelar
+Subject: computing essentials
